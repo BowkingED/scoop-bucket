@@ -1,0 +1,36 @@
+{
+    "version": "1.2.1",
+    "description": "Cross-platform desktop music player with rich lyric support and wide audio format compatibility",
+    "homepage": "https://splayer-next.imsyy.top",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1/SPlayer-Next-1.2.1-x64-portable.zip",
+            "hash": "4c029e915d0b1a15c78683f05679b3985015c8c7e9314a22725701d4f800e79c"
+        },
+        "arm64": {
+            "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v1.2.1/SPlayer-Next-1.2.1-arm64-portable.zip",
+            "hash": "3c524bf37aa36cd49a9c448eebfd499c6fc75858cb079a8222ef7f7f1d0c3948"
+        }
+    },
+    "shortcuts": [
+        [
+            "SPlayer-Next.exe",
+            "SPlayer Next"
+        ]
+    ],
+    "persist": "UserData",
+    "checkver": {
+        "github": "https://github.com/SPlayer-Dev/SPlayer-Next"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v$version/SPlayer-Next-$version-x64-portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v$version/SPlayer-Next-$version-arm64-portable.zip"
+            }
+        }
+    }
+}
